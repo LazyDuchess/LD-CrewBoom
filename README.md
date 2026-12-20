@@ -1,5 +1,5 @@
 # LD CrewBoom
-This Repository is a custom fork of the [CrewBoom Unity Project](https://github.com/LunaCapra/CrewBoom).
+This Repository is a custom fork of the [CrewBoom Unity Project](https://github.com/crew-boom/CrewBoom).
 
 ## Features
 * Stubbed Dynamic Bones scripts are included.
@@ -16,4 +16,4 @@ Head to the "Releases" tab to download the latest version. You'll be able to use
 
 [LD CrewBoom Documentation](https://github.com/LazyDuchess/LD-CrewBoom/wiki) (How to install, new/changed features)
 
-[CrewBoom Documentation](https://github.com/LunaCapra/CrewBoom/wiki)
+[CrewBoom Documentation](https://github.com/crew-boom/CrewBoom/wiki)
